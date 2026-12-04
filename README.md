@@ -8,4 +8,4 @@ Ce travail a été effectué en binôme par :
 
 ## Contenu du dépôt
 * Vous trouverez ci-dessus les fichiers PDF contenant l'intégralité de notre rapport et les livrables du projet.
-*
+
