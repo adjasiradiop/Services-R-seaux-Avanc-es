@@ -1,0 +1,14 @@
+$TTL 604800
+@   IN  SOA ns1.glsi.lan. bineta.glsi.lan. (
+            2026121501  ; serial
+            604800      ; refresh
+            86400       ; retry
+            2419200     ; expire
+            604800 )    ; negative cache
+@           IN  NS     ns1.glsi.lan.
+ns1         IN  A      192.168.56.10
+srv         IN  A      192.168.56.10
+pc-win      IN  A      192.168.56.1
+cli-linux   IN  A      192.168.56.50
+fichiers    IN  CNAME  srv
+bureau      IN  CNAME  srv

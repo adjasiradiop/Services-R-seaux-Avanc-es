@@ -1,0 +1,31 @@
+# Matrice des droits SMARTTECH (domaine glsi.lan)
+# r = lecture seule, rw = lecture + ecriture
+# Une regle sur un utilisateur remplace celle de son groupe.
+domaine: glsi.lan
+
+groupes:
+  - glsi
+  - direction
+
+utilisateurs:
+  bouki:
+    groupes: [glsi]
+  toto:
+    groupes: [glsi]
+  dg:
+    groupes: [glsi, direction]
+
+partages:
+  projets:
+    chemin: /srv/samba/projets
+    acces:
+      glsi: rw
+      toto: r
+  direction:
+    chemin: /srv/samba/direction
+    chiffrement: required
+    acces:
+      direction: rw
+  homes:
+    chemin: /srv/samba/homes
+    perso: true

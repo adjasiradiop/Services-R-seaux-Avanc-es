@@ -1,0 +1,11 @@
+$TTL 604800
+@   IN  SOA ns1.glsi.lan. bineta.glsi.lan. (
+            2026121501  ; serial
+            604800
+            86400
+            2419200
+            604800 )
+@   IN  NS   ns1.glsi.lan.
+10  IN  PTR  srv.glsi.lan.
+1   IN  PTR  pc-win.glsi.lan.
+50  IN  PTR  cli-linux.glsi.lan.
