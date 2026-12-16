@@ -1,0 +1,29 @@
+# Secrets et identifiants
+.env
+.env.*
+!.env.example
+**/secrets.env
+**/credentials*
+**/*secret*
+
+# Cles privees
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+
+# Captures reseau
+*.pcap
+*.pcapng
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*~
